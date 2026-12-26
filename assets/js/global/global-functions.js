@@ -281,3 +281,46 @@ function aplly_gallery_filter(gallery_filter_button) {
   // CERRAR LA LISTA DE FILTRO
   toggle_gallery_filter(list_element);
 }
+
+/**** FUNCION PARA COPIAR CONTENIDO HTML A OTRA SECCIÓN VISIBLE EN MOBILES ****/
+
+function copyHTML_to_mobileelem(objective_class_element) {
+  let element_from_copy = $(objective_class_element + ".desktop-only");
+  let element_to_paste = $(objective_class_element + ".mobile-only");
+  let html_element_from_copy = element_from_copy.html();
+  let comparator_status = false;
+
+  const objective_observer = new IntersectionObserver(
+    (elements, objective_observer) => {
+      elements.forEach((elem) => {
+        if (
+          elem.isIntersecting &&
+          element_to_paste.is(":visible") &&
+          !element_from_copy.is(":visible")
+        ) {
+          element_to_paste.html(html_element_from_copy);
+          comparator_status = true;
+        } else if (
+          !element_to_paste.is(":visible") &&
+          element_from_copy.is(":visible")
+        ) {
+          element_to_paste.html("");
+          comparator_status = false;
+        }
+      });
+    },
+    {
+      root: null,
+      rootMargin: "0px",
+      threshold: 0.1,
+    },
+  );
+
+  const elements_to_observe = document.querySelectorAll(
+    objective_class_element + ".mobile-only",
+  );
+
+  elements_to_observe.forEach((elem) => {
+    objective_observer.observe(elem);
+  });
+}

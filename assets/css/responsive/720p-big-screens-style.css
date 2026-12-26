@@ -46,6 +46,18 @@
     height: 220px !important;
   }
 
+  /* BLOQUES PARA SECCIONES */
+
+  .block-features {
+    grid-template-columns: 85%;
+  }
+
+  /* IMAGEN GRANDE LATERAL */
+
+  .big-image-lateral {
+    height: 1250px;
+  }
+
   /***********************************************
   ==========HOME-PAGE SECCIONES - ESTILOS=========
   ***********************************************/

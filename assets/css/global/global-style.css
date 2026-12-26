@@ -562,3 +562,21 @@ footer .footer-copyright {
 a.footer-social-link {
   height: 15.2px;
 }
+
+/****************************************
+========OTROS ELEMENTOS- ESTILOS=========
+****************************************/
+
+/* CARRUSELES DE SERVICIOS */
+
+.custom-section:has(.architecture-slider) .container-flex-row:first-child {
+  display: block;
+}
+
+.architecture-slider {
+  display: none;
+}
+
+.custom-section:has(.architecture-slider) .tns-outer {
+  display: none;
+}

@@ -105,7 +105,7 @@
     font-size: 1.4rem;
   }
 
-  /* SECTION BACKGROUND */
+  /* SECTION BACKGROUND - DESKTOP Y MOVILES */
 
   .section-background-image.height-700 {
     margin-top: -2rem;
@@ -121,6 +121,13 @@
     padding-left: 1rem;
     padding-right: 1rem;
     padding-bottom: 2rem;
+  }
+
+  .section-background-image.mobile-only {
+    padding-top: 1rem !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    padding-bottom: 1rem !important;
   }
 
   /* CARDS ITEMS */
@@ -156,6 +163,18 @@
   .card-skills-container .card-skills-row:nth-child(odd) {
     padding-left: 5rem !important;
     padding-right: 5rem !important;
+  }
+
+  /* BLOQUES PARA SECCIONES */
+
+  .block-features {
+    grid-template-columns: 100%;
+  }
+
+  /* IMAGEN GRANDE LATERAL */
+
+  .big-image-lateral {
+    height: 1400px;
   }
 
   /***********************************************

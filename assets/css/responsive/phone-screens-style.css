@@ -25,6 +25,14 @@
     font-size: 1.1rem;
   }
 
+  .block-subtitle {
+    font-size: 1.5rem;
+  }
+
+  .block-subtitle text {
+    font-size: 1rem;
+  }
+
   /**********************************
   =========BOTONES - ESTILOS=========
   ***********************************/
@@ -165,7 +173,7 @@
     display: none !important;
   }
 
-  /* SECTION BACKGROUND */
+  /* SECTION BACKGROUND - DESKTOP Y MOVILES */
 
   .section-background-image.height-700 {
     margin-top: 0rem;
@@ -182,6 +190,74 @@
   .section-background-image .mobiles-only-visible {
     padding-left: 2rem;
     align-content: flex-end;
+  }
+
+  /* SECTION BACKGROUND - VERSION SOLO PARA DISPOSITIVOS MOVILES */
+
+  .section-background-image.mobile-only {
+    width: 100%;
+    height: 920px !important;
+    padding: 0rem !important;
+    position: relative;
+    margin-top: -13.2rem;
+  }
+
+  .section-background-content.mobile-only {
+    color: #fff;
+    text-shadow: 1px 2px 0px #000000;
+    z-index: 100;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex: 1 1 0px;
+  }
+
+  .section-background-content.black-gradient-level-100.mobile-only {
+    background: linear-gradient(0deg, rgb(0 0 0) 0%, rgb(255 255 255 / 10%) 100%);
+  }
+
+  .section-background-content.black-gradient-level-80.mobile-only {
+    background: linear-gradient(0deg, rgb(0 0 0) 80%, rgb(255 255 255 / 10%) 100%);
+  }
+
+  .section-background-content.black-gradient-level-50.mobile-only {
+    background: linear-gradient(0deg, rgb(0 0 0) 50%, rgb(255 255 255 / 10%) 100%);
+  }
+
+  .section-background-photo.mobile-only {
+    display: block;
+  }
+
+  .section-background-text.mobile-only {
+    padding-top: 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  /* BLOQUES PARA SECCIONES */
+
+  .block-big-image-lateral.desktop-only {
+    display: none;
+  }
+
+  .block-information.desktop-only {
+    display: none;
+  }
+
+  .block-information.mobile-only {
+    display: grid;
+    padding-top: 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .block-features {
+    grid-template-columns: 90%;
   }
 
   /* FORMULARIO MODERNO */
@@ -367,7 +443,7 @@
 
   .gallery-filter .filter-selection-list.display-none {
     display: none;
-  } 
+  }
 
   .gallery-filter .filter-selection-list.hide-list {
     animation: gradual-opacity-to-0-animation 0.5s ease forwards;
@@ -811,4 +887,23 @@
   a.footer-social-link {
     height: auto;
   }
+
+  /****************************************
+  ========OTROS ELEMENTOS- ESTILOS=========
+  ****************************************/
+
+  /* CARRUSELES DE SERVICIOS */
+
+  .custom-section:has(.architecture-slider) .container-flex-row:first-child {
+    display: none;
+  }
+
+  .architecture-slider {
+    display: block;
+  }
+
+  .custom-section:has(.architecture-slider) .tns-outer {
+    display: block;
+  }
+
 }

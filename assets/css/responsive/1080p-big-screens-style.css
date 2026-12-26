@@ -15,7 +15,7 @@
     font-size: 3.5rem;
   }
 
-  /* SECTION BACKGROUND */
+  /* SECTION BACKGROUND - DESKTOP Y MOVILES */
 
   .section-background-image.height-700 {
     margin-top: -15.7rem;
@@ -25,6 +25,13 @@
   .section-background-image.height-400 {
     min-height: 500px !important;
     margin-top: -16rem;
+  }
+
+  .section-background-image.mobile-only {
+    padding-top: 2rem !important;
+    padding-left: 20rem !important;
+    padding-right: 20rem !important;
+    padding-bottom: 4rem !important;
   }
 
   .section-background-text {
@@ -140,14 +147,44 @@
     height: 390px !important;
   }
 
-  /********** ESTILOS GLOBALES **********/
+  /* BLOQUES PARA SECCIONES */
+
+  .block-features {
+    grid-template-columns: 90%;
+  }
+
+  /* IMAGEN GRANDE LATERAL */
+
+  .big-image-lateral {
+    height: 2100px;
+  }
 
   /**********************************************
-  =========MAX WIDTH - ESTILOS=========
+  =========ESTILOS GLOBALES=========
   ***********************************************/
+
+  /********** MAX WIDTH - ESTILOS **********/
 
   .max-width-50 {
     max-width: 70%;
+  }
+
+  /********** BLOCK TITLE / SUBTITLE / DESCRIPTION - ESTILOS **********/
+
+  .block-title {
+    font-size: 2.25rem;
+  }
+
+  .block-subtitle {
+    font-size: 2.25rem;
+  }
+
+  .block-subtitle text {
+    font-size: 1.5rem;
+  }
+
+  .block-description {
+    font-size: 1.6rem;
   }
 
   /********************************************

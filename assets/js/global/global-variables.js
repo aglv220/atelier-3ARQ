@@ -31,8 +31,10 @@ var CLASS_testimonials_carousel = ".testimonials-slider";
 var CLASS_proyects_carousel = ".proyects-slider";
 var CLASS_clients_carousel = ".clients-slider";
 var CLASS_custom_carousel = ".custom-slider";
+var CLASS_architecture_carousel = ".architecture-slider";
 
-var CLASS_seldetzone_gallery_filter = ".gallery-filter .filter-selection-details";
+var CLASS_seldetzone_gallery_filter =
+  ".gallery-filter .filter-selection-details";
 var CLASS_togicn_gallery_filter = ".gallery-filter .filter-toggle-icon";
 var CLASS_btnitem_gallery_filter = ".gallery-filter .filter-button";
 var CLASS_txtselected_gallery_filter = ".gallery-filter .filter-text-value";
@@ -44,6 +46,8 @@ var CLASS_txtselected_gallery_filter = ".gallery-filter .filter-text-value";
 // PRELOAD CONTAINER ELEMENT
 var preload_spinner_container_element = $(CLASS_preload_spinner_container);
 
+// CARRUSELES DEL SITIO WEB
 var testimonials_carousel = $(CLASS_testimonials_carousel);
 var proyects_carousel = $(CLASS_proyects_carousel);
 var clients_carousel = $(CLASS_clients_carousel);
+var architecture_carousel = $(CLASS_architecture_carousel);

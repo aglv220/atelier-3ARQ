@@ -14,6 +14,8 @@ $(document).ready(function () {
   function load_startup_functions() {
     // INICIAR PRELOAD [SPINNER DE CARGA] DE LA WEB
     init_preload_spinner(preload_spinner_container_element, false);
+    // OBSERVADOR PARA COPIAR HTML A ELEMENTOS MÓBILES DINÁMICOS
+    copyHTML_to_mobileelem(".block-information");
   }
 
   // FUNCIÓN: OCULTAR DINAMICAMENTE EL SUBMENU LIST MEDIANTE EVENTOS MOUSEENTER, MOUSELEAVE Y CLICK

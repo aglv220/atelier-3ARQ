@@ -1,7 +1,7 @@
 # Atelier3Arq - Arquitectura en Viña del Mar Chile
-# Diseño de página web con HTML5 - versión alpha 2.1 - 20-12-2026
+# Diseño de página web con HTML5 - versión beta 1.0 - 27-12-2026
 
-![Fondo de la empresa](media/wallpapers/screenshot.png)
+![Fondo de la empresa](media/wallpapers/screenshot.jpg)
 
 I. Nuevo diseño del sitio web realizado en base al prototipo en Figma.
 

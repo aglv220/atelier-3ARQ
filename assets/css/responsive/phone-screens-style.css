@@ -51,7 +51,7 @@
     display: grid;
     grid-template-rows: auto minmax(0, 1fr);
     overflow: hidden;
-    border-bottom: 0.65rem solid #303030;
+    /*border-bottom: 0.65rem solid #303030;*/
   }
 
   .mobile-layout>.header-website {
@@ -160,7 +160,7 @@
 
   .custom-section .section-main-message.pr-3 {
     padding-right: revert-rule;
-    width: 100%;
+    width: auto;
   }
 
   /* CLASES Y ELEMENTOS PARA MÓVILES */
@@ -262,12 +262,20 @@
 
   /* FORMULARIO MODERNO */
 
+  .custom-section .form-blocks.flex-1-1-0 {
+    flex: auto;
+  }
+
   form.modern-contact-form .display-grid.grid-column-2 {
     grid-template-columns: 1fr;
   }
 
   .modern-form-group label {
     font-size: 0.8rem;
+  }
+
+  .modern-form-control::placeholder {
+    font-size: 0.9rem;
   }
 
   form.modern-contact-form button.atelier-button {
@@ -389,7 +397,7 @@
   }
 
   .gallery-filter .filter-selection-details {
-    grid-template-columns: 35% 45% 20%;
+    grid-template-columns: 40% 40% 20%;
     border-radius: 0.8rem;
     padding-left: 1.1rem;
     border: 0.1rem solid rgba(0, 0, 0, 0.3);
@@ -401,12 +409,13 @@
   }
 
   .gallery-filter .filter-text-label {
-    font-size: 1rem;
+    font-size: 0.9rem;
   }
 
   .gallery-filter .filter-text-value {
     display: initial;
-    padding-top: 0.1rem;
+    padding-top: 0.175rem;
+    font-size: 0.8rem;
   }
 
   .gallery-filter .filter-toggle-icon {
@@ -830,7 +839,7 @@
 
   footer {
     border-top: 0.5rem solid #2d2d2d;
-    border-bottom: 0.1rem solid #2d2d2d;
+    /*border-bottom: 0.1rem solid #2d2d2d;*/
   }
 
   footer .footer-blocks-section {

@@ -4,6 +4,19 @@ ESTILOS GLOBALES DE LA WEB - VERSIÓN 1.0
 #########################################
 ****************************************/
 
+/* DEVELOPER DESIGNER - COPYRIGHT */
+
+a.team-developer {
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.5s;
+}
+
+a.team-developer:hover {
+  color: #ff8200;
+  text-shadow: 0px 0px 8px #ffffff8c;
+}
+
 /****************************************
 ========COMPONENTES HTML - ESTILOS=======
 ****************************************/
@@ -552,6 +565,7 @@ footer .footer-copyright {
   padding-left: 12rem;
   padding-right: 12rem;
   padding-bottom: 1rem;
+  cursor: pointer;
 }
 
 .footer-copyright .section-subtitle {

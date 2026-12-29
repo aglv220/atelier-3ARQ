@@ -13,6 +13,10 @@ Este sitio web incluye las siguientes páginas:
 
 3. Página "Servicios" - Información resumida sobre los servicios que ofrece la empresa.
 
+4. Página "Proyectos" - Lista de todos los proyectos realizados por la empresa.
+
+5. Página "Arquitectura" - Página informativa del servicio de arquitectura de la empresa.
+
 II. Esta versión incluye las siguientes funcionalidades:
 
 1. Hojas de estilo responsivas, por tamaño de pantalla de dispositivo.

@@ -140,6 +140,15 @@
     grid-template-columns: 1fr;
   }
 
+  .top-menu-responsive li a {
+    font-size: 0.9rem;
+  }
+
+  .top-menu-responsive li {
+    padding-top: 0.9rem;
+    padding-bottom: 0.9rem;
+  }
+
   /****************************************
   =========TINY SLIDER - ESTILOS===========
   ****************************************/

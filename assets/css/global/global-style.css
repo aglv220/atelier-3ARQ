@@ -159,6 +159,11 @@ a.top-menu-link[aria-current="page"], a.toggle-submenu-parent[aria-current="page
   text-shadow: #ffab54 0px 1px 1px;
 }
 
+a.responsive-menu-link[aria-current="page"], a.responsive-submenu-link[aria-current="page"] {
+  color: #ff8200;
+  text-shadow: #757900 0px 1px 1px;
+}
+
 /* FOCUS SOBRE ELEMENTOS DE MENU SUPERIOR - TOP-BAR */
 
 a.top-menu-link:focus {
@@ -394,7 +399,7 @@ a.toggle-submenu-parent:focus {
 .navigation-responsive-submenu-list {
   position: relative;
   color: #fff;
-  padding-top: 1.5rem;
+  padding-top: 1.25rem;
   padding-bottom: 0rem;
   padding-left: 0rem;
   padding-right: 0.65rem;

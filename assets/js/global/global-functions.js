@@ -1,8 +1,29 @@
+/**********************************************
+###############################################
+VARIABLES DE RUTA DEL SISTEMA - VERSIÓN 1.0        
+###############################################
+**********************************************/
+
+var pathname = window.location.pathname;
+var data_path = pathname.split("/");
+var root_path = "/" + data_path[1] + "/";
+var url_value = window.location.href;
+var page_name = get_pagename(url_value);
+
 /*****************************************
 ##########################################
 FUNCIONES GLOBALES DE LA WEB - VERSIÓN 1.0
 ##########################################
 *****************************************/
+
+/**** FUNCIÓN PARA OBTENER EL NOMBRE DE LA PÁGINA ****/
+
+function get_pagename(url_value) {
+  var index = url_value.lastIndexOf("/") + 1;
+  var filenameWithExtension = url_value.substr(index);
+  var filename = filenameWithExtension.split(".")[0];
+  return filename;
+}
 
 /**** FUNCIÓN PARA INICIAR SPINNER DE CARGA DE LA WEB ****/
 
@@ -222,42 +243,69 @@ function toggle_responsive_submenu(submenu_list_element) {
   }, 250);
 }
 
-/**** FUNCION PARA ABRIR / CERRAR LISTA DE FILTRO DE GALERIA DE IMAGENES ****/
+/**** FUNCION PARA ABRIR / CERRAR LISTA DE FILTRO DE GALERIA DE IMAGENES  
+      FUNCION PARA ABRIR / CERRAR LISTA DE SELECT MODERNO           ****/
 
-function toggle_gallery_filter(filter_list_element) {
-  let filter_list_visible = filter_list_element.is(":visible");
-  let toggle_filter_button = filter_list_element.prev();
-  let toggle_filter_icon = toggle_filter_button.children().last().children();
+function toggle_select_list(
+  select_list_element,
+  icon_change_animation_pos = "up",
+  css_apllyto_activeselect = false,
+) {
+  let select_list_visible = select_list_element.is(":visible");
+  let select_list_details_elem = select_list_element.prev();
+  let toggle_select_icon = select_list_details_elem.children().last().children();
+  let DEF_icon_change_animation = "fa-chevron-down";
 
-  if (filter_list_visible === false) {
+  if (icon_change_animation_pos == "up") {
+    DEF_icon_change_animation = "fa-chevron-up";
+  } else if (icon_change_animation_pos == "left") {
+    DEF_icon_change_animation = "fa-chevron-left";
+  }
+
+  isFALSE_apllyCSS_selectlist =
+    css_apllyto_activeselect == false || css_apllyto_activeselect == "false"
+      ? true
+      : false;
+
+  if (select_list_visible === false) {
     // MOSTRAR
 
-    filter_list_element.removeClass("hide-list");
-    filter_list_element.removeClass("display-none");
-    filter_list_element.addClass("display-grid");
+    if (!isFALSE_apllyCSS_selectlist) {
+      select_list_details_elem.addClass(css_apllyto_activeselect);
+      select_list_element.addClass(css_apllyto_activeselect);
+    }
 
-    toggle_filter_icon.removeClass("fa-chevron-down");
-    toggle_filter_icon.addClass("fa-chevron-up");
+    select_list_element.removeClass("hide-list");
+    select_list_element.removeClass("display-none");
+    select_list_element.addClass("display-grid");
 
-    toggle_filter_icon.addClass("animation-rotation");
-  } else if (filter_list_visible === true) {
+    toggle_select_icon.removeClass("fa-chevron-down");
+    toggle_select_icon.addClass(DEF_icon_change_animation);
+
+    toggle_select_icon.addClass("animation-rotation");
+  } else if (select_list_visible === true) {
     // OCULTAR
 
+    if (!isFALSE_apllyCSS_selectlist) {
+      select_list_details_elem.removeClass(css_apllyto_activeselect);
+      select_list_element.removeClass(css_apllyto_activeselect);
+    }
+
     setTimeout(() => {
-      filter_list_element.removeClass("display-grid");
-      filter_list_element.addClass("display-none");
+      select_list_element.removeClass("display-grid");
+      select_list_element.addClass("display-none");
     }, 250);
 
-    filter_list_element.addClass("hide-list");
+    select_list_element.addClass("hide-list");
 
-    toggle_filter_icon.addClass("fa-chevron-down");
-    toggle_filter_icon.removeClass("fa-chevron-up");
+    toggle_select_icon.addClass("fa-chevron-down");
+    toggle_select_icon.removeClass(DEF_icon_change_animation);
 
-    toggle_filter_icon.addClass("animation-rotation");
+    toggle_select_icon.addClass("animation-rotation");
   }
 
   setTimeout(() => {
-    toggle_filter_icon.remove("animation-rotation");
+    toggle_select_icon.remove("animation-rotation");
   }, 250);
 }
 

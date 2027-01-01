@@ -27,7 +27,7 @@
     margin-top: -16rem;
   }
 
-  .section-background-image.mobile-only {
+  .section-background-image.mobile-view {
     padding-top: 2rem !important;
     padding-left: 20rem !important;
     padding-right: 20rem !important;
@@ -155,8 +155,41 @@
 
   /* IMAGEN GRANDE LATERAL */
 
-  .big-image-lateral {
+  .big-image-lateral.height-large {
     height: 2100px;
+  }
+
+  .big-image-lateral.height-medium {
+    height: 950px;
+  }
+
+  .big-image-lateral.height-medium-mt--8 {
+    height: 650px;
+    margin-top: -7rem;
+  }
+
+  /* MODERN SELECT LIST */
+
+  .modern-select-list-control .modern-select-list-text-label {
+    font-size: 1.2rem;
+  }
+
+  .modern-select-list-control .modern-select-list-item-value h4 {
+    font-size: 1.1rem;
+  }
+
+  .modern-select-list-control .modern-select-list-item-value p {
+    font-size: 1.2rem;
+  }
+
+  /* FICHA DE CARACTERISTICAS */
+
+  .feature-sheet-item h4 {
+    font-size: 1.4rem;
+  }
+
+  .feature-sheet-item p {
+    font-size: 1.3rem;
   }
 
   /**********************************************
@@ -173,6 +206,14 @@
 
   .block-title {
     font-size: 2.25rem;
+  }
+
+  .block-title.size-3xl {
+    font-size: 2.55rem;
+  }
+
+  .block-title.size-4xl {
+    font-size: 2.65rem;
   }
 
   .block-subtitle {

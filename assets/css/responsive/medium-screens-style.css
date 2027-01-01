@@ -123,7 +123,7 @@
     padding-bottom: 2rem;
   }
 
-  .section-background-image.mobile-only {
+  .section-background-image.mobile-view {
     padding-top: 1rem !important;
     padding-left: 1rem !important;
     padding-right: 1rem !important;
@@ -173,8 +173,22 @@
 
   /* IMAGEN GRANDE LATERAL */
 
-  .big-image-lateral {
+  .big-image-lateral.height-large {
     height: 1400px;
+  }
+
+  .big-image-lateral.height-medium {
+    height: 730px;
+  }
+
+  /* FICHA DE CARACTERISTICAS */
+
+  .feature-sheet-item h4 {
+    font-size: 0.8rem;
+  }
+
+  .feature-sheet-item p {
+    font-size: 0.8rem;
   }
 
   /***********************************************

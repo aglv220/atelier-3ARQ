@@ -73,6 +73,7 @@ ul.header-info-list {
   text-align: center;
   padding-top: 0.5rem;
   margin-block-start: 0;
+  cursor: pointer;
 }
 
 ul.header-info-list li {
@@ -157,14 +158,14 @@ ul.header-info-list li:not(:first-child)::before {
 /* FOCUS SOBRE ELEMENTOS DE MENU SUPERIOR - TOP-BAR */
 
 a.top-menu-link:focus {
-  border: 0.15rem solid #984f01;
+  border: 0.15rem solid #ff8200;
   outline-offset: 0px;
   outline: none;
 }
 
-/*
+
 .navigation-top-submenu:has(a.toggle-submenu-parent:focus) {
-  border: 0.15rem solid #294df3;
+  border: 0.15rem solid #ff8200;
   outline-offset: 0px;
   outline: none;
 }
@@ -175,12 +176,12 @@ a.toggle-submenu-parent:focus {
   outline: none;
 }
 
-.navigation-top-submenu:has(a.toggle-submenu-parent:focus)
+/* .navigation-top-submenu:has(a.toggle-submenu-parent:focus)
   .submenu-icon.toggle-submenu {
   border: 0.15rem solid #294df3;
   border-radius: 1rem;
   padding: 0rem;
-}*/
+} */
 
 /* ENLACES CON SUBMENU E ICONO DENTRO DEL MENU DE NAVEGACION */
 
@@ -583,14 +584,24 @@ a.footer-social-link {
 
 /* CARRUSELES DE SERVICIOS */
 
-.custom-section:has(.architecture-slider) .container-flex-row:first-child {
+.custom-section:has(.service-projects-slider) .container-flex-row:first-child {
   display: block;
 }
 
-.architecture-slider {
+.service-projects-slider {
   display: none;
 }
 
-.custom-section:has(.architecture-slider) .tns-outer {
+.custom-section:has(.service-projects-slider) .tns-outer {
+  display: none;
+}
+
+/* CARRUSELES DE PROYECTOS */
+
+.project-photos-slider {
+  display: none;
+}
+
+.custom-section:has(.project-photos-slider) .tns-outer {
   display: none;
 }

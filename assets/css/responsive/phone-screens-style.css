@@ -25,12 +25,52 @@
     font-size: 1.1rem;
   }
 
+  .block-title.size-3xl {
+    font-size: 1.5rem;
+  }
+
+  .block-title.size-4xl {
+    font-size: 1.6rem;
+  }
+
   .block-subtitle {
     font-size: 1.5rem;
   }
 
   .block-subtitle text {
     font-size: 1rem;
+  }
+
+  .block-title subtext {
+    display: initial;
+  }
+
+  /********************************************
+  =========PADDING / ESPACIADO GLOBAL=========
+  ********************************************/
+
+  /* PADDING TOP 3REM PERO EN MOBILES */
+
+  .mobile-pt-3 {
+    padding-top: 3rem !important;
+  }
+
+  .mobile-pt-0 {
+    padding-top: 0 !important;
+  }
+
+  .mobile-pb-0 {
+    padding-bottom: 0 !important;
+  }
+
+  /********************************************
+  =====MÁRGENES DEL BLOQUE - INICIO O FIN=====
+  ********************************************/
+
+  /* SIN MARGIN BLOCK AL INICIO Y AL FINAL - SOLO EN MOBILES */
+
+  .no-m-block-s {
+    margin-block-end: 0.15em;
   }
 
   /**********************************
@@ -189,6 +229,11 @@
     min-height: 700px !important;
   }
 
+  .section-background-image.height-500 {
+    margin-top: 0rem;
+    min-height: 705px !important;
+  }
+
   .section-background-text {
     padding-top: 1rem;
     padding-left: 1rem;
@@ -203,7 +248,7 @@
 
   /* SECTION BACKGROUND - VERSION SOLO PARA DISPOSITIVOS MOVILES */
 
-  .section-background-image.mobile-only {
+  .section-background-image.mobile-view {
     width: 100%;
     height: 920px !important;
     padding: 0rem !important;
@@ -211,7 +256,7 @@
     margin-top: -13.2rem;
   }
 
-  .section-background-content.mobile-only {
+  .section-background-content.mobile-view {
     color: #fff;
     text-shadow: 1px 2px 0px #000000;
     z-index: 100;
@@ -224,23 +269,23 @@
     flex: 1 1 0px;
   }
 
-  .section-background-content.black-gradient-level-100.mobile-only {
+  .section-background-content.black-gradient-level-100.mobile-view {
     background: linear-gradient(0deg, rgb(0 0 0) 0%, rgb(255 255 255 / 10%) 100%);
   }
 
-  .section-background-content.black-gradient-level-80.mobile-only {
+  .section-background-content.black-gradient-level-80.mobile-view {
     background: linear-gradient(0deg, rgb(0 0 0) 80%, rgb(255 255 255 / 10%) 100%);
   }
 
-  .section-background-content.black-gradient-level-50.mobile-only {
+  .section-background-content.black-gradient-level-50.mobile-view {
     background: linear-gradient(0deg, rgb(0 0 0) 50%, rgb(255 255 255 / 10%) 100%);
   }
 
-  .section-background-photo.mobile-only {
+  .section-background-photo.mobile-view {
     display: block;
   }
 
-  .section-background-text.mobile-only {
+  .section-background-text.mobile-view {
     padding-top: 2rem;
     padding-left: 2rem;
     padding-right: 2rem;
@@ -257,7 +302,7 @@
     display: none;
   }
 
-  .block-information.mobile-only {
+  .block-information.mobile-view {
     display: grid;
     padding-top: 2rem;
     padding-left: 2rem;
@@ -367,6 +412,20 @@
     padding-top: 4rem;
   }
 
+  /* MODERN SELECT LIST */
+
+  .display-grid.grid-column-2:has(.modern-select-list-column) {
+    grid-template-columns: 1fr !important;
+  }
+
+  .display-grid.grid-column-2 .modern-select-list-column:last-child {
+    padding-top: 1rem;
+  }
+
+  .modern-select-list-control .modern-select-list-text-label {
+    font-size: 0.75rem;
+  }
+
   /* GALERIA DE IMAGENES MODERNA VER. 1 */
 
   .gallery-rows-block .gallery-row {
@@ -465,6 +524,108 @@
 
   .gallery-filter .filter-selection-list.hide-list {
     animation: gradual-opacity-to-0-animation 0.5s ease forwards;
+  }
+
+  /* GALERIA MODERNA VER. 2 - SMALL */
+
+  .sm-gallery-rows-block .gallery-content-container {
+    display: none;
+  }
+
+  .sm-gallery-rows-block .gallery-content-container:has(.features-sheet) {
+    display: initial;
+  }
+
+  .sm-gallery-rows-block .gallery-content-container .mobile-view {
+    display: none;
+  }
+
+  .sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(odd) .gallery-content-container:nth-child(odd) {
+    height: 220px;
+  }
+
+  .sm-gallery-rows-block .gallery-row {
+    grid-template-columns: auto;
+  }
+
+  .sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(odd) .gallery-subrow:nth-child(odd) {
+    grid-template-columns: 1fr;
+  }
+
+  /* FICHA DE CARACTERISTICAS */
+
+  .features-sheet {
+    border: 1px solid #c4c4c4;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-top: 0rem;
+  }
+
+  .features-sheet .feature-sheet-item {
+    grid-template-columns: none;
+    grid-template-rows: 1fr;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .features-sheet .feature-block-sheet {
+    grid-template-rows: none;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .features-sheet .feature-sheet-item:first-of-type {
+    padding-top: 0rem;
+    padding-bottom: 0rem;
+  }
+
+  .features-sheet .feature-sheet-item:last-of-type {
+    padding-top: 1.5rem;
+    padding-bottom: 0rem;
+  }
+
+  .features-sheet .feature-block-sheet .feature-sheet-item:first-of-type {
+    padding-top: 0.5rem;
+  }
+
+  .features-sheet .feature-block-sheet .feature-sheet-item:last-of-type {
+    padding-top: 0.5rem;
+    padding-left: 2rem;
+  }
+
+  .feature-sheet-item h4 {
+    margin-block-end: 0.4em;
+    font-weight: 400;
+    font-size: 0.9em;
+  }
+
+  .feature-sheet-item p {
+    font-weight: 600;
+    word-break: break-word;
+  }
+
+  .features-sheet-division {
+    display: block;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    border: none;
+    height: 0.05rem;
+    background-color: #c4c4c4;
+  }
+
+  .features-sheet-division.vertical {
+    transform: rotate(270deg);
+    width: 25%;
+    left: 8.5rem;
+    top: 6.6rem;
+  }
+
+  .features-sheet .features-sheet-division.horizontal:first-of-type {
+    top: 4rem;
+  }
+
+  .features-sheet .features-sheet-division.horizontal:last-of-type {
+    top: 9.2rem;
   }
 
   /**********************************************
@@ -912,15 +1073,25 @@
 
   /* CARRUSELES DE SERVICIOS */
 
-  .custom-section:has(.architecture-slider) .container-flex-row:first-child {
+  .custom-section:has(.service-projects-slider) .container-flex-row:first-child {
     display: none;
   }
 
-  .architecture-slider {
+  .service-projects-slider {
     display: block;
   }
 
-  .custom-section:has(.architecture-slider) .tns-outer {
+  .custom-section:has(.service-projects-slider) .tns-outer {
+    display: block;
+  }
+
+  /* CARRUSELES DE PROYECTOS */
+
+  .project-photos-slider {
+    display: block;
+  }
+
+  .custom-section:has(.project-photos-slider) .tns-outer {
     display: block;
   }
 

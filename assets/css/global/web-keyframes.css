@@ -118,6 +118,41 @@ KEYFRAMES ANIMACIONES WEB - VERSIÓN 1.0
   }
 }
 
+/* ANIMACION ABRIR ACORDEON */
+
+@keyframes open-accordion {
+    0% {
+        max-height: 0;
+        opacity: 0;
+        padding-top: 0;
+        padding-bottom: 0;
+        overflow: hidden;
+    }
+    100% {
+        max-height: 500px; 
+        opacity: 1;
+        overflow: hidden;
+    }
+}
+
+/* ANIMACION CERRAR ACORDEON */
+
+@keyframes close-accordion {
+    0% {
+        max-height: 500px; 
+        opacity: 1;
+        overflow: hidden;
+    }
+    100% {
+        max-height: 0;
+        opacity: 0;
+        padding-top: 0;
+        padding-bottom: 0;
+        border-width: 0;
+        overflow: hidden;
+    }
+}
+
 /* MOVER HACIA LA DERECHA*/
 
 @keyframes move-to-right-animation {

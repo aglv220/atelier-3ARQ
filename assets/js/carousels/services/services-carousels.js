@@ -4,13 +4,13 @@ CARRUSELES DE IMAGENES / ELEMENTOS - VERSIÓN 1.0
 #################################################
 ************************************************/
 
-var architecture_slider;
+var serviceproyects_slider;
 
-/* CARRUSEL DE PROYECTOS RELACIONADOS - PÁGINA ARQUITECTURA */
+/* CARRUSEL DE PROYECTOS RELACIONADOS - PÁGINAS DE SERVICIOS */
 
-if (architecture_carousel.length != 0) {
-  architecture_slider = tns({
-    container: CLASS_architecture_carousel,
+if (serviceproyects_carousel.length != 0) {
+  serviceproyects_slider = tns({
+    container: CLASS_serviceproyects_slider,
     items: 1,
     mouseDrag: true,
     center: true,

@@ -54,6 +54,40 @@ button.atelier-button {
 }
 
 /****************************************
+        FICHA DE CARACTERISTICAS
+****************************************/
+
+.features-sheet {
+  display: grid;
+  grid-template-rows: 1fr;
+  row-gap: 1rem;
+  margin-top: 2rem;
+  align-items: start;
+}
+
+.features-sheet .feature-block-sheet {
+  display: grid;
+  grid-template-rows: 1fr;
+  row-gap: 1rem;
+  align-items: start;
+}
+
+.feature-sheet-item {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  align-items: center;
+}
+
+.feature-sheet-item h4, .feature-sheet-item p {
+  margin-block-start: 0em;
+  margin-block-end: 0em;
+}
+
+.features-sheet-division {
+  display: none;
+}
+
+/****************************************
         FORMULARIO MODERNO
 ****************************************/
 
@@ -280,10 +314,6 @@ select.modern-form-control:open::picker-icon {
   padding-bottom: 0.8rem;
 }
 
-.gallery-rows-block .gallery-row .gallery-column:nth-child(odd) .gallery-image-container {
-  height: 250px;
-}
-
 .gallery-rows-block .gallery-column:nth-child(odd) .gallery-subrow:nth-child(odd) {
   grid-template-columns: 1fr;
 }
@@ -292,8 +322,132 @@ select.modern-form-control:open::picker-icon {
   grid-template-columns: 1fr 1fr;
 }
 
+.gallery-rows-block .gallery-row .gallery-column:nth-child(odd) .gallery-image-container {
+  height: 250px;
+}
+
 .gallery-rows-block .gallery-column:nth-child(odd) .gallery-subrow:nth-child(even) .gallery-image-container {
   height: 290px;
+}
+
+/*********************************************
+    GALERIA DE IMAGENES MODERNA VER. 2 (SMALL)
+**********************************************/
+
+.sm-gallery-rows-block .gallery-row {
+  display: grid;
+  padding-top: 0.8rem;
+  gap: 0rem 0.8rem;
+  grid-template-columns: 70% 30%;
+}
+
+.sm-gallery-rows-block img {
+  border-radius: 0.55rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  transition: all 0.5s;
+}
+
+.sm-gallery-rows-block .gallery-content-container {
+  width: 100%;
+  position: relative;
+  cursor: pointer;
+}
+
+.sm-gallery-rows-block .gallery-subrow {
+  display: grid;
+  gap: 0rem 0.8rem;
+  padding: 0rem;
+}
+
+.sm-gallery-rows-block .gallery-image-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.sm-gallery-rows-block .gallery-content-container:hover img {
+  box-shadow: 0px 0px 4px 1px rgb(255 130 0 / 80%);
+}
+
+/**** PRIMERA FILA DE LA GALERIA DE IMAGENES - 1° ROW GALLERY ROW ****/
+
+/* 1ERA COLUMNA - 1ERA FILA TEMPLATE DE 2 COLUMNAS | POSICION DE CONTENIDO */
+
+.sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(odd) .gallery-subrow:nth-child(odd) {
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+}
+
+/* 1ERA COLUMNA - 2DA FILA TEMPLATE DE 1 COLUMNA */
+
+.sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(odd) .gallery-subrow:nth-child(even) {
+  grid-template-columns: 1fr;
+}
+
+/* 1ERA COLUMNA - 1ERA FILA - 1ERA IMAGEN DE LA IZQUIERDA */
+
+.sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(odd) .gallery-content-container:nth-child(odd) {
+  height: 400px;
+}
+
+/* 1ERA COLUMNA - 1ERA FILA - 2DA IMAGEN DE LA DERECHA */
+
+.sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(odd) .gallery-content-container:nth-child(even) {
+  height: 250px;
+  align-content: end;
+}
+
+/* 1ERA COLUMNA - 2DA FILA - 1 IMAGEN INFERIO */
+
+.sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(odd) .gallery-subrow:nth-child(even) .gallery-content-container {
+  height: 290px;
+}
+
+/* 2DA COLUMNA - IMAGEN SUPERIOR */
+
+.sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(even) .gallery-subrow:nth-child(odd) .gallery-content-container {
+  height: 400px;
+}
+
+/* 2DA COLUMNA - IMAGEN INFERIOR */
+
+.sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(even) .gallery-subrow:nth-child(even) .gallery-content-container {
+  height: 290px;
+}
+
+/* 1ERA COLUMNA - SEGUNDA FILA */
+
+.sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(odd) .gallery-subrow:last-child {
+  padding-top: 0.8rem;
+}
+
+/* 2DA COLUMNA - PRIMERA FILA */
+
+.sm-gallery-rows-block .gallery-row:nth-child(odd) .gallery-column:nth-child(even) .gallery-subrow:first-child {
+  padding-bottom: 0.8rem;
+}
+
+/**** SEGUNDA FILA DE LA GALERIA DE IMAGENES - 2° ROW GALLERY ROW****/
+
+.sm-gallery-rows-block .gallery-row:nth-child(even) {
+  grid-template-columns: 100%;
+  grid-template-areas: "col-1 col-2";
+  grid-template-columns: 20% 80%;
+}
+
+.sm-gallery-rows-block .gallery-row:nth-child(even) .gallery-column {
+  grid-area: col-2;
+}
+
+.sm-gallery-rows-block .gallery-row:nth-child(even) .gallery-column .gallery-content-container {
+  height: 250px;
 }
 
 /****************************************
@@ -355,15 +509,121 @@ select.modern-form-control:open::picker-icon {
 }
 
 /****************************************
+SELECT MODERNO CON LISTA DE INFORMACIÓN 
+****************************************/
+
+.modern-select-list-column {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+
+.modern-select-list-control {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+  column-gap: 3rem;
+  cursor: pointer;
+}
+
+.modern-select-list-control .modern-select-list-details {
+  display: grid;
+  grid-template-columns: 90% 10%;
+  border-radius: 0.8rem;
+  padding-left: 1.1rem;
+  border: 0.1rem solid rgba(75, 75, 75, 0.15);
+  transition: all 0.5s;
+}
+
+.modern-select-list-control .modern-select-list-details.select-list-active {
+  background-color: #ff8200;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.modern-select-list-control .modern-select-list-text-label {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+}
+
+.modern-select-list-control .modern-select-list-toggle-icon {
+  text-align: center;
+  align-content: center;
+}
+
+.modern-select-list-control .modern-select-list-items {
+  display: grid;
+  grid-template-columns: 1fr;
+  text-align: left;
+  border-radius: 0.5rem;
+  border: 0.1rem solid rgba(75, 75, 75, 0.15);
+  border-top: none;
+  background-color: #f9f9f9de;
+  transition: all 0.5s;
+}
+
+.modern-select-list-control .modern-select-list-items.select-list-active {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.modern-select-list-control .modern-select-list-item-value {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  padding: 0.9rem 4rem 0.9rem 1rem;
+}
+
+.modern-select-list-control .modern-select-list-item-value h4 {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin-block-start: 0em;
+  margin-block-end: 0em;
+}
+
+.modern-select-list-control .modern-select-list-item-value p {
+  margin-block-start: 0.6em;
+  margin-block-end: 0em;
+}
+
+.modern-select-list-control .modern-select-list-items.display-grid {
+  animation: open-accordion 0.35s ease-out forwards;
+}
+
+.modern-select-list-control .modern-select-list-items.display-none {
+  display: none;
+}
+
+.modern-select-list-control .modern-select-list-items.hide-list {
+  animation: close-accordion 0.3s ease-in forwards;
+}
+
+/****************************************
     LATERAL BIG IMAGE SECTION 
 ****************************************/
 
 .big-image-lateral {
   width: 100%;
-  height: 1200px;
   margin-top: -15.2rem;
   position: relative;
   cursor: pointer;
+}
+
+.big-image-lateral.height-large {
+  height: 1200px;
+}
+
+.big-image-lateral.height-medium {
+  height: 600px;
+}
+
+.big-image-lateral.height-medium-mt--8 {
+  height: 500px;
+  margin-top: -8rem;
 }
 
 .big-image-lateral img {
@@ -500,7 +760,7 @@ SECTION BACKGROUND PARA DESKTOP Y MOBILE
 
 /* VERSION SOLO PARA DISPOSITIVOS MOVILES */
 
-.section-background-image.mobile-only {
+.section-background-image.mobile-view {
   width: auto;
   height: auto !important;
   position: initial;
@@ -511,7 +771,7 @@ SECTION BACKGROUND PARA DESKTOP Y MOBILE
   padding-bottom: 4rem !important;
 }
 
-.section-background-content.mobile-only {
+.section-background-content.mobile-view {
   color: inherit;
   text-shadow: none;
   z-index: initial;
@@ -524,23 +784,23 @@ SECTION BACKGROUND PARA DESKTOP Y MOBILE
   flex: unset;
 }
 
-.section-background-text.mobile-only {
+.section-background-text.mobile-view {
   padding: unset;
 }
 
-.section-background-content.black-gradient-level-100.mobile-only {
+.section-background-content.black-gradient-level-100.mobile-view {
   background: none;
 }
 
-.section-background-content.black-gradient-level-80.mobile-only {
+.section-background-content.black-gradient-level-80.mobile-view {
   background: none;
 }
 
-.section-background-content.black-gradient-level-50.mobile-only {
+.section-background-content.black-gradient-level-50.mobile-view {
   background: none;
 }
 
-.section-background-photo.mobile-only {
+.section-background-photo.mobile-view {
   display: none;
 }
 
@@ -548,7 +808,7 @@ SECTION BACKGROUND PARA DESKTOP Y MOBILE
   display: grid;
 }
 
-.block-information.mobile-only {
+.block-information.mobile-view {
   display: none;
 }
 

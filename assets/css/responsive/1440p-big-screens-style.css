@@ -34,7 +34,7 @@
     padding-bottom: 4rem;
   }
 
-  .section-background-image.mobile-only {
+  .section-background-image.mobile-view {
     padding-top: 2rem !important;
     padding-left: 30rem !important;
     padding-right: 30rem !important;
@@ -164,10 +164,42 @@
 
   /* IMAGEN GRANDE LATERAL */
 
-  .big-image-lateral {
+  .big-image-lateral.height-large {
     height: 2000px;
   }
 
+  .big-image-lateral.height-medium {
+    height: 850px;
+  }
+
+  .big-image-lateral.height-medium-mt--8 {
+    height: 600px;
+    margin-top: -4rem;
+  }
+
+  /* MODERN SELECT LIST */
+
+  .modern-select-list-control .modern-select-list-text-label {
+    font-size: 1.5rem;
+  }
+
+  .modern-select-list-control .modern-select-list-item-value h4 {
+    font-size: 1.3rem;
+  }
+
+  .modern-select-list-control .modern-select-list-item-value p {
+    font-size: 1.5rem;
+  }
+
+  /* FICHA DE CARACTERISTICAS */
+
+  .feature-sheet-item h4 {
+    font-size: 1.5rem;
+  }
+
+  .feature-sheet-item p {
+    font-size: 1.4rem;
+  }
 
   /**********************************
   =========ESTILOS GLOBALES=========
@@ -183,6 +215,14 @@
 
   .block-title {
     font-size: 2.3rem;
+  }
+
+  .block-title.size-3xl {
+    font-size: 2.6rem;
+  }
+
+  .block-title.size-4xl {
+    font-size: 2.7rem;
   }
 
   .block-subtitle {

@@ -54,8 +54,26 @@
 
   /* IMAGEN GRANDE LATERAL */
 
-  .big-image-lateral {
+  .big-image-lateral.height-large {
     height: 1250px;
+  }
+
+  .big-image-lateral.height-medium {
+    height: 630px;
+  }
+
+  .big-image-lateral.height-medium-mt--8 {
+    margin-top: -11rem;
+  }
+
+  /* FICHA DE CARACTERISTICAS */
+
+  .feature-sheet-item h4 {
+    font-size: 0.8rem;
+  }
+
+  .feature-sheet-item p {
+    font-size: 0.8rem;
   }
 
   /***********************************************

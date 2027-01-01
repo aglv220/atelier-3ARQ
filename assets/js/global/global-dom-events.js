@@ -37,16 +37,21 @@ $(document).ready(function () {
     toggle_responsive_menu();
   });
 
-  // EVENTO: CLICK A BOTON - TOOGLE ICON DEL FILTRO PARA GALERIA DE IMAGENES
+  // EVENTO: CLICK A BOTON - TOOGLE ICON DEL FILTRO PARA GALERIA DE IMAGENES / SELECT MODERNO
 
-  $(CLASS_seldetzone_gallery_filter).on("click", function () {
-    var tooglezone_elem = $(this);
-    var filter_list_elem = tooglezone_elem.next();
-    var filtericon_list_elem = tooglezone_elem.children().last();
-    if (filtericon_list_elem.is(":visible")) {
-      toggle_gallery_filter(filter_list_elem);
-    }
-  });
+  $(CLASS_seldetzone_gallery_filter + "," + CLASS_seldetzone_modern_select).on(
+    "click",
+    function () {
+      var tooglezone_elem = $(this);
+      var icon_change_pos = tooglezone_elem.attr("js-icon-change-pos");
+      var select_active_class = tooglezone_elem.attr("js-active-change");
+      var select_icon_list_elem = tooglezone_elem.children().last();
+      var select_list_items_elem = tooglezone_elem.next();
+      if (select_icon_list_elem.is(":visible")) {
+        toggle_select_list(select_list_items_elem, icon_change_pos, select_active_class);
+      }
+    },
+  );
 
   // EVENTO: CLICK A BOTON - ELEMENTO DE LISTA DE FILTRO PARA GALERIA DE IMAGENES
 

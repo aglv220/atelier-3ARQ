@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Atelier3Arq - Proyecto: Casa Cantera</title>
+
+    <!-- FAVICON DE LA WEB -->
+
+    <link rel="shortcut icon" href="../../media/favicon/favicon.svg" type="image/x-icon">
+
+    <!-- FONT FAMILY MONTSERRAT - GOOGLE APIS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- FUENTES - PAQUETE DE ICONOS FONT AWESOME 7 -->
+
+    <script src="https://kit.fontawesome.com/9d672a3242.js" crossorigin="anonymous"></script>
+
+    <!-- HOJA DE ESTILOS - KEYFRAMES DE ANIMACIONES -->
+
+    <link rel="stylesheet" href="../../assets/css/global/web-keyframes.css">
+
+    <!-- HOJA DE ESTILOS - ANIMACIONES Y TRANSICIONES DE LA WEB -->
+
+    <link rel="stylesheet" href="../../assets/css/global/web-animations.css">
+
+    <!-- HOJA DE ESTILOS - CLASES CSS GENERALES -->
+
+    <link rel="stylesheet" href="../../assets/css/global/css-classes.css">
+
+    <!-- HOJA DE ESTILOS - HOMEPAGE CSS -->
+
+    <link rel="stylesheet" href="../../assets/css/pages/home-page/home-page-style.css">
+
+    <!-- HOJA DE ESTILOS - CSS GLOBAL PARA TODAS LAS PAGINAS -->
+
+    <link rel="stylesheet" href="../../assets/css/global/global-style.css">
+
+    <!-- HOJA DE ESTILOS - COMPONENTES HTML GLOBALES -->
+
+    <link rel="stylesheet" href="../../assets/css/global/components.css">
+
+    <!-- COMPLEMENTO CSS - TINY SLIDER -->
+
+    <link rel="stylesheet" href="../../assets/plugins/tiny-slider/css/tiny-slider.css">
+
+    <!--########### HOJA DE ESTILOS - ESTILOS RESPONSIVOS POR TAMAÑO DE PANTALLA ###########-->
+
+    <!-- PANTALLAS PEQUEÑAS -->
+
+    <link rel="stylesheet" href="../../assets/css/responsive/small-screens-style.css">
+
+    <!-- PANTALLAS MEDIANAS -->
+
+    <link rel="stylesheet" href="../../assets/css/responsive/medium-screens-style.css">
+
+    <!-- PANTALLAS GRANDES - 1440P (2K MAC) - 2560 X 1440 -->
+
+    <link rel="stylesheet" href="../../assets/css/responsive/1440p-big-screens-style.css">
+
+    <!-- PANTALLAS GRANDES - 1080P - 1920 X 1080 -->
+
+    <link rel="stylesheet" href="../../assets/css/responsive/1080p-big-screens-style.css">
+
+    <!-- PANTALLAS GRANDES / MEDIANAS - 720P - 1280 X 720 APROX -->
+
+    <link rel="stylesheet" href="../../assets/css/responsive/720p-big-screens-style.css">
+
+    <!-- PANTALLAS DE CELULAR -->
+
+    <link rel="stylesheet" href="../../assets/css/responsive/phone-screens-style.css">
+
+    <!-- PANTALLAS DE TABLET -->
+
+    <link rel="stylesheet" href="../../assets/css/responsive/tablet-screens-style.css">
+
+    <!--########### HOJA DE ESTILOS - PRELOAD SPINNER CARGA DE PÁGINA ###########-->
+
+    <link rel="stylesheet" href="../../assets/css/global/preload.min.css">
+
+    <!-- SCRIPT JS - VALIDACIÓN DE CARACTERES -->
+    <script src="../../assets/js/validation/characters-validation.js"></script>
+
+</head>
+
+<body class="mobile-layout">
+
+    <header class="header-website">
+
+        <div class="header-top-bar bg-gray-transparent-06">
+
+            <div class="header-info">
+
+                <ul class="header-info-list fade-in-up">
+                    <li>Arquitectura</li>
+                    <li>Construcción</li>
+                    <li>Aislación</li>
+                    <li>Consultoría</li>
+                </ul>
+
+            </div>
+
+            <div class="header-navigation">
+
+                <div class="navigation-logo fade-in-right">
+                    <a href="../../index.html">
+                        <img alt="Logotipo principal de la empresa" src="../../media/logos/logo-atelier-color-alt.svg">
+                    </a>
+                </div>
+
+                <nav class="navigation-toggle">
+
+                    <div class="responsive-menu-icon">
+                        <button class="toggle-menu-button" aria-label="Abrir menú">
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+
+                </nav>
+
+                <div class="navigation-top-menu fade-in-left">
+
+                    <a href="../../index.html" class="top-menu-link">Inicio</a>
+
+                    <a href="../../nosotros.html" class="top-menu-link">Nosotros</a>
+
+                    <div class="navigation-top-submenu">
+
+                        <a href="../../servicios.html" class="toggle-submenu-parent">Servicios</a>
+
+                        <div class="submenu-icon toggle-submenu">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+
+                        <div class="navigation-top-submenu-list display-none">
+
+                            <a href="../servicios/arquitectura.html" class="top-submenu-link">Arquitectura</a>
+
+                            <a href="../servicios/construccion.html" class="top-submenu-link">Construcción</a>
+
+                            <a href="../servicios/aislacion.html" class="top-submenu-link">Aislación</a>
+
+                            <a href="../servicios/consultoria.html" class="top-submenu-link">Consultoría</a>
+
+                        </div>
+
+                    </div>
+
+                    <a href="../../proyectos.html" class="top-menu-link">Proyectos</a>
+
+                    <a href="../../contacto.html" class="top-menu-link">Contáctanos</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- LISTA DE NAVEGACION PARA MOVILES OCULTA -->
+
+        <div class="top-menu-responsive">
+
+            <div class="responsive-menu-toggle">
+                <button class="toggle-menu-button" aria-label="Abrir menú">
+                    &times;
+                </button>
+            </div>
+
+            <div class="responsive-menu-image">
+                <a href="../../index.html">
+                    <img alt="Logo de menú responsivo" src="../../media/logos/logo-atelier-color-alt.svg">
+                </a>
+            </div>
+
+            <ul>
+                <li>
+                    <a class="responsive-menu-link" href="../../index.html">Inicio</a>
+                </li>
+                <li>
+                    <a class="responsive-menu-link" href="../../nosotros.html">Nosotros</a>
+                </li>
+                <li>
+                    <div class="responsive-navigation-submenu">
+
+                        <a class="responsive-menu-link toggle-responsive-parent-submenu"
+                            href="../../servicios.html">Servicios</a>
+
+                        <div class="responsive-submenu-icon toggle-responsive-submenu">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+
+                        <div class="navigation-responsive-submenu-list display-none">
+
+                            <a href="../servicios/arquitectura.html" class="responsive-submenu-link">Arquitectura</a>
+
+                            <a href="../servicios/construccion.html" class="responsive-submenu-link">Construcción</a>
+
+                            <a href="../servicios/aislacion.html" class="responsive-submenu-link">Aislación</a>
+
+                            <a href="../servicios/consultoria.html" class="responsive-submenu-link">Consultoría</a>
+
+                        </div>
+
+                    </div>
+                </li>
+                <li>
+                    <a class="responsive-menu-link" href="../../proyectos.html">Proyectos</a>
+                </li>
+                <li>
+                    <a class="responsive-menu-link" href="../../contacto.html">Contáctanos</a>
+                </li>
+            </ul>
+
+        </div>
+
+    </header>
+
+    <div class="website-scroll">
+
+        <div class="body-container">
+
+            <!-- SECCION # 1 - BIENVENIDA -->
+
+            <section class="custom-section section-background-image height-500 observer-section" obs-id="s-solid">
+
+                <div class="section-background-photo">
+                    <img src="../../media/images/pages/projects/casa-cantera/00-hero-casa-cantera.jpg">
+                </div>
+
+                <div class="display-grid grid-column-2 grid-c-gap-3 desktop-only">
+
+                    <div class="align-content-start">
+
+                        <div
+                            class="section-background-content black-gradient-level-100 display-grid grid-row-1 align-content-end mobile-view">
+
+                            <div class="section-background-text mobile-view fade-in-down">
+
+                                <h5 class="section-subtitle text-primary">
+                                    Ficha técnica
+                                </h5>
+                                <h2 class="block-title size-4xl">
+                                    Casa Cantera
+                                </h2>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SECCION # 2 - FICHA TÉCNICA -->
+
+            <section class="custom-section observer-section" obs-id="s-solid">
+
+                <div class="container-flex-row">
+
+                    <div class="flex-1-1-0 align-content-start p-1">
+
+                        <div class="sm-gallery-rows-block">
+
+                            <div class="gallery-row fade-in-up">
+
+                                <div class="gallery-column">
+
+                                    <div class="gallery-subrow">
+
+                                        <div class="gallery-content-container">
+
+                                            <h2 class="block-title size-3xl fw-bold mobile-view">
+                                                Casa Cantera
+                                            </h2>
+
+                                            <h2 class="block-title fw-bold mt-3 mobile-view">
+                                                Ficha técnica
+                                            </h2>
+
+                                            <div class="features-sheet">
+
+                                                <div class="feature-sheet-item">
+                                                    <h4>Ubicación</h4>
+                                                    <p>Olmué, Valparaíso</p>
+                                                </div>
+
+                                                <hr class="features-sheet-division horizontal">
+
+                                                <div class="feature-block-sheet">
+
+                                                    <div class="feature-sheet-item">
+                                                        <h4>Servicio</h4>
+                                                        <p>Arquitectura</p>
+                                                    </div>
+
+                                                    <hr class="features-sheet-division vertical">
+
+                                                    <div class="feature-sheet-item">
+                                                        <h4>Año</h4>
+                                                        <p>2026</p>
+                                                    </div>
+
+                                                </div>
+
+                                                <hr class="features-sheet-division horizontal">
+
+                                                <div class="feature-sheet-item">
+                                                    <h4>Estado</h4>
+                                                    <p>Proyecto en proceso</p>
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                        <div class="gallery-content-container">
+                                            <a href="#" class="gallery-image-link">
+                                                <img
+                                                    src="../../media/images/pages/home-page/proyects-section/09-proyecto-cafeteria-johnson.jpg">
+                                            </a>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="gallery-subrow">
+
+                                        <div class="gallery-content-container">
+                                            <a href="#" class="gallery-image-link">
+                                                <img
+                                                    src="../../media/images/pages/home-page/proyects-section/07-proyecto-casa-lliu-lliu.jpg">
+                                            </a>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="gallery-column">
+
+                                    <div class="gallery-subrow">
+
+                                        <div class="gallery-content-container">
+                                            <a href="#" class="gallery-image-link">
+                                                <img
+                                                    src="../../media/images/pages/home-page/proyects-section/08-proyecto-casa-vargas.jpg">
+                                            </a>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="gallery-subrow">
+
+                                        <div class="gallery-content-container">
+                                            <a href="#" class="gallery-image-link">
+                                                <img
+                                                    src="../../media/images/pages/home-page/proyects-section/07-proyecto-casa-lliu-lliu.jpg">
+                                            </a>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="gallery-row fade-in-up">
+
+                                <div class="gallery-column">
+                                    <div class="gallery-content-container">
+                                        <a href="#" class="gallery-image-link">
+                                            <img
+                                                src="../../media/images/pages/home-page/proyects-section/07-proyecto-casa-lliu-lliu.jpg">
+                                        </a>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="project-photos-slider">
+
+                    <div class="card-member">
+                        <a href="">
+                            <div class="card-member-photo height-300">
+                                <img src="../../media/images/pages/home-page/proyects-section/08-proyecto-casa-vargas.jpg"
+                                    alt="Foto de miembro del equipo">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="card-member">
+                        <a href="">
+                            <div class="card-member-photo height-300">
+                                <img src="../../media/images/pages/home-page/proyects-section/08-proyecto-casa-vargas.jpg"
+                                    alt="Foto de miembro del equipo">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="card-member">
+                        <a href="">
+                            <div class="card-member-photo height-300">
+                                <img src="../../media/images/pages/home-page/proyects-section/08-proyecto-casa-vargas.jpg"
+                                    alt="Foto de miembro del equipo">
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <div class="spinner-container display-none">
+            <div class="spinner">
+                <img class="company-logo-spinner" src="../../media/logos/logo-atelier-color-alt.svg">
+                <div class="bounce1"></div>
+                <div class="bounce2"></div>
+                <div class="bounce3"></div>
+            </div>
+        </div>
+
+        <footer class="bg-secondary-solid observer-section" obs-id="s-solid">
+
+            <div class="contact-section grid-pattern-background container-flex-row align-items-center text-white">
+
+                <div class="contact-details flex-1-1-0 fade-in-up">
+
+                    <h2 class="section-title">
+                        ¿Tienes un proyecto en mente?
+                    </h2>
+
+                    <p class="section-main-message">
+                        Conversemos sobre cómo hacer realidad tu próximo espacio.
+                    </p>
+
+                </div>
+
+                <div class="contact-button flex-1-1-0 fade-in-up text-center">
+
+                    <a href="../../contacto.html" class="atelier-button primary-button">
+                        Hablemos de tu proyecto <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-blocks-section display-grid grid-column-3-t1-t1-t2">
+
+                <div class="footer-block">
+                    <div class="footer-logo-company fade-in-up">
+                        <a href="../../index.html">
+                            <img alt="" src="../../media/logos/logo-atelier-color-alt.svg">
+                        </a>
+                    </div>
+                    <div class="footer-message text-white fade-in-up">
+                        <p>
+                            Evaluemos tu proyecto. Contáctanos de forma rápida y personalizada mediante nuestros canales
+                            de comunicación.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="footer-block">
+                    <div class="footer-menu display-grid grid-row-5 grid-r-gap-2 text-left fade-in-up">
+                        <a class="footer-menu-link" href="../../index.html">Inicio</a>
+                        <a class="footer-menu-link" href="../../nosotros.html">Nosotros</a>
+                        <a class="footer-menu-link" href="../../servicios.html">Servicios</a>
+                        <a class="footer-menu-link" href="../../proyectos.html">Proyectos</a>
+                        <a class="footer-menu-link" href="../../contacto.html">Contáctanos</a>
+                    </div>
+                </div>
+
+                <div class="footer-block">
+                    <div class="footer-social-media display-grid grid-row-5 grid-r-gap-2 text-left fade-in-up">
+                        <p>
+                            Encuéntranos en:
+                        </p>
+                        <a class="footer-social-link" href="#"><i class="fa-brands fa-instagram"></i>
+                            <text>Atelier_3Arq</text></a>
+                        <a class="footer-social-link" href="#"><i class="fa-brands fa-whatsapp"></i> <text>+56 9 3073
+                                3600</text></a>
+                        <a class="footer-social-link" href="#"><i class="fa-solid fa-location-dot"></i> <text>18 N, n°
+                                1624,
+                                ViÑA DEL MAR</text></a>
+                        <a class="footer-social-link" href="#"><i class="fa-regular fa-envelope"></i>
+                            <text>contacto@atelier3arq.cl</text></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-copyright">
+                <h4 class="section-subtitle text-white text-left fade-in-up">
+                    Copyright © 2026 Atelier3arq - Todos los derechos reservados - <a
+                        href="https://www.facebook.com/ESGPeru" class="team-developer" target="_blank">Desarrollado por
+                        Empire-Soft-Group</a>
+                </h4>
+            </div>
+
+        </footer>
+    </div>
+
+    <!-- JQUERY CORE 4.1.0 -->
+    <script src="../../assets/plugins/jquery/js/jquery-4.1.0.js"></script>
+
+    <!-- TINY SLIDER -->
+    <script src="../../assets/plugins/tiny-slider/js/tiny-slider.js"></script>
+
+    <!-- VARIABLES GLOBALES JS -->
+    <script src="../../assets/js/global/global-variables.js"></script>
+
+    <!-- FUNCIONES JS GLOBALES -->
+    <script src="../../assets/js/global/global-functions.js"></script>
+
+    <!-- EVENTOS DOM GLOBALES JS -->
+    <script src="../../assets/js/global/global-dom-events.js"></script>
+
+    <!-- FUNCIONES OBSERVADOR DE ANIMACIONES JS -->
+    <script src="../../assets/js/observers-cores/animation-observer-core.js"></script>
+
+    <!-- FUNCIONES OBSERVADOR DE HEADER JS -->
+    <script src="../../assets/js/observers-cores/header-observer-core.js"></script>
+
+    <!-- FUNCIONES CARRUSEL DE ELEMENTOS - HOME-PAGE JS -->
+    <script src="../../assets/js/carousels/home-page/home-page-carousels.js"></script>
+
+    <!-- FUNCIONES CARRUSEL DE ELEMENTOS - SERVICIOS JS -->
+    <script src="../../assets/js/carousels/services/services-carousels.js"></script>
+
+    <!-- FUNCIONES CARRUSEL DE ELEMENTOS - PROYECTOS JS -->
+    <script src="../../assets/js/carousels/projects/projects-carousels.js"></script>
+
+</body>
+
+</html>

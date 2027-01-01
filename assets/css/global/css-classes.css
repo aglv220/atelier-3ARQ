@@ -235,13 +235,47 @@
   font-size: 1.5rem;
 }
 
+.block-title.fw-bold {
+  font-weight: 450;
+}
+
+.block-title subtext {
+  display: block;
+}
+
+.block-title.size-md {
+  font-size: 1.3rem;
+}
+
+.block-title.size-lg {
+  font-size: 1.4rem;
+}
+
+.block-title.size-xl {
+  font-size: 1.6rem;
+}
+
+.block-title.size-2xl {
+  font-size: 1.7rem;
+}
+
+.block-title.size-3xl {
+  font-weight: 450;
+  font-size: 1.8rem;
+}
+
+.block-title.size-4xl {
+  font-weight: 450;
+  font-size: 1.9rem;
+}
+
 .block-subtitle {
   text-transform: uppercase;
   font-weight: 600;
   font-size: 1.1rem;
 }
 
-.block-subtitle text{
+.block-subtitle text {
   font-size: 0.7rem;
 }
 
@@ -256,6 +290,10 @@
   font-size: 0.65rem;
 }
 
+.section-subtitle text {
+  color: #7a7979;
+}
+
 .section-title {
   font-weight: 300;
   font-size: 2rem;
@@ -268,8 +306,8 @@
 
 .section-description,
 .section-main-message {
-  font-weight: 300;
-  font-size: 0.9rem;
+  font-weight: 350;
+  font-size: 0.95rem;
 }
 
 .section-main-message {
@@ -360,6 +398,16 @@
 
 .mb-6 {
   margin-bottom: 6rem;
+}
+
+/** CLASES - MÁRGENES DEL BLOQUE - INICIO O FIN **/
+
+.no-m-block-s {
+  margin-block-start: 0em;
+}
+
+.no-m-block-e {
+  margin-block-end: 0em;
 }
 
 .m-block-08 {
